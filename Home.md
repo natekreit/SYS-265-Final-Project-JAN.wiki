@@ -12,6 +12,6 @@ Welcome to the SYS-265-Final-Project-JAN wiki!
 | mgmt01-jan      | 172.16.1.14  | Server 2019 GUI   | Active Directory Controller |                      |
 | mgmt02-jan      | 172.16.1.16  | Ubuntu            | Active Directory Controller |                      |
 | docker01-jan    | 172.16.1.5   | Ubuntu            | Hosting Docker              |                      |
-| dfs01-jan       | TBD          | Server 2019 Core  |                             |                      |
-| dfs02-jan       | TBD          | Server 2019 Core  |                             |                      |
-| util01-jan      | 172.16.1.15  | Rocky 8           |                             |                      |
+| dfs01-jan       | TBD          | Server 2019 Core  | File System                 |                      |
+| dfs02-jan       | TBD          | Server 2019 Core  | File System                 |                      |
+| util01-jan      | 172.16.1.15  | Rocky 8           | Testing                     |                      |
