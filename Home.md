@@ -2,8 +2,8 @@ Welcome to the SYS-265-Final-Project-JAN wiki!
 
 | Connection      | IP address   | OS Version        | Usage                       | Local Users          | 
 |-----------------|--------------|-------------------|-----------------------------|----------------------|
-| WAN             | 10.0.17.2    | PFSense           |                             |                      |
-| WAN Upstream    | 10.0.17.50   | PFSense           |                             |                      |
+| WAN             | 10.0.17.50   | PFSense           |                             |                      |
+| WAN Upstream    | 10.0.17.2    | PFSense           |                             |                      |
 | fw01-jan  LAN   | 172.16.1.2   | PFSense           | Connection from LAN to WAN  |                      |
 | wks01-jan       | 172.16.1.101 | Windows 10        | Workstation                 | jan-loc,             |
 | wks02-jan       | 172.16.1.102 | Windows 10        | Workstation                 | jan-loc,             |
