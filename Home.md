@@ -4,13 +4,13 @@ Welcome to the SYS-265-Final-Project-JAN wiki!
 |-----------------|--------------|-------------------|-----------------------------|----------------------|---------------|
 | WAN             | 10.0.17.50   | PFSense           |                             |                      |               |
 | WAN Upstream    | 10.0.17.2    | PFSense           |                             |                      |               |
-| fw01-jan  LAN   | 172.16.1.2   | PFSense           | Connection from LAN to WAN  |                      |               |
+| fw01-jan  LAN   | 172.16.1.2   | PFSense           | Connection from LAN to WAN  | Admin                |               |
 | wks01-jan       | 172.16.1.101 | Windows 10        | Workstation                 | jan-loc,             |               |
 | wks02-jan       | 172.16.1.102 | Windows 10        | Workstation                 | jan-loc,             |               |
-| ad01-jan        | 172.16.1.12  | Server 2019 Core  | Domain Controller           |                      | jan-adm, jan  |
-| ad02-jan        | 172.16.1.13  | Server 2019 Core  | Domain Controller           |                      |               |
-| mgmt01-jan      | 172.16.1.14  | Server 2019 GUI   | Active Directory Controller |                      |               |
-| mgmt02-jan      | 172.16.1.16  | Ubuntu            | Active Directory Controller |                      |               |
+| ad01-jan        | 172.16.1.12  | Server 2019 Core  | Domain Controller           | Administrator        | jan-adm, jan  |
+| ad02-jan        | 172.16.1.13  | Server 2019 Core  | Domain Controller           | Administrator        |               |
+| mgmt01-jan      | 172.16.1.14  | Server 2019 GUI   | Active Directory Controller | jan-loc              |               |
+| mgmt02-jan      | 172.16.1.16  | Ubuntu            | Active Directory Controller | administrator        |               |
 | docker01-jan    | 172.16.1.5   | Ubuntu            | Hosting Docker              |                      |               |
 | dfs01-jan       | TBD          | Server 2019 Core  | File System                 |                      |               |
 | dfs02-jan       | TBD          | Server 2019 Core  | File System                 |                      |               |
