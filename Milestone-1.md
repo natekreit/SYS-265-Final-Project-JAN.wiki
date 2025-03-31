@@ -12,4 +12,4 @@ Switch the WAN and Upstream Gateway IP addresses.
 ### Problem
 The error occurred when trying to add the domain controller to the server manager.
 ### Solution
-Originaly, the local administrator was signed in on management where the server manager is, but by logging out and logging in as a domain admin, the domain controller can be added to the server manager. The error seemed to occur because of an authentication error because a local user was trying to add the domain controller.
+Originally, the local administrator was signed in on management where the server manager is, but by logging out and logging in as a domain admin, the domain controller can be added to the server manager. The error seemed to occur because of an authentication error caused by a local user trying to add the domain controller.
