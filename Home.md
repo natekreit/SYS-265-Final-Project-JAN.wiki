@@ -1,5 +1,7 @@
 Welcome to the SYS-265-Final-Project-JAN wiki!
 
+
+# Network Documentation
 | Connection      | IP address   | OS Version        | Usage                       | Local Users          | Domain Users  |
 |-----------------|--------------|-------------------|-----------------------------|----------------------|---------------|
 | WAN             | 10.0.17.50   | PFSense           |                             |                      |               |
