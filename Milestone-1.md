@@ -6,7 +6,7 @@
 | Domain Joined wks01-02 | This test displays both workstations domain joined.                   |         |
 | Redundant AD DS        | This test displays fault tolerance between the AD DS machines.        |         |
 
-# Tasks
+# Tests
 
 
 # Issues
