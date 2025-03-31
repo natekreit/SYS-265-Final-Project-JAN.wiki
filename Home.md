@@ -22,6 +22,9 @@ Welcome to the SYS-265-Final-Project-JAN wiki!
 | util01-jan      | 172.16.1.15  | Rocky 8           | Testing                     |                      |               |
 
 # RVTM
-
+| Task                 | Description                                                           | Testing |
+|----------------------|-----------------------------------------------------------------------|---------|
+| Routing Works        | This test ensures that all systems are connected and can communicate. |         |
+| Domain Users Created | This test displays our domain users.                                  |         |
 
 # Network Diagram
