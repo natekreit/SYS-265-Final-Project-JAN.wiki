@@ -4,6 +4,7 @@ Welcome to the SYS-265-Final-Project-JAN wiki!
 * [Milestone 2](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Milestone-2)
 * [Milestone 3](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Milestone-3)
 
+
 # Network Documentation
 | Connection      | IP address   | OS Version        | Usage                       | Local Users          | Domain Users  |
 |-----------------|--------------|-------------------|-----------------------------|----------------------|---------------|
@@ -21,18 +22,22 @@ Welcome to the SYS-265-Final-Project-JAN wiki!
 | dfs02-jan       | TBD          | Server 2019 Core  | File System                 |                      |               |
 | util01-jan      | 172.16.1.15  | Rocky 8           | Testing                     |                      |               |
 
-# RVTM
-| Task                   | Description                                                           | Testing |
-|------------------------|-----------------------------------------------------------------------|---------|
-| Routing Works          | This test ensures that all systems are connected and can communicate. |         |
-| Domain Users Created   | This test displays our domain users.                                  |         |
-| Domain Joined wks01-02 | This test displays both workstations domain joined.                   |         |
-| Redundant AD DS        | This test displays fault tolerance between the AD DS machines.        |         |
-| Redundant DHCP         | This test displays fault tolerance between the DHCP machines.         |         |
-| Ansible Machines       | This test displays the ansible controller and nodes are configured.   |         |
-| Domain Join Util       | This test displays Util on the domain.                                |         |
-| Configured mgmt02      | This test displays the second management machines configuration.      |         |
 
+# RVTM
+| Task                    | Description                                                           | Testing |
+|-------------------------|-----------------------------------------------------------------------|---------|
+| Routing Works           | This test ensures that all systems are connected and can communicate. |         |
+| Domain Users Created    | This test displays our domain users.                                  |         |
+| Domain Joined wks01-02  | This test displays both workstations domain joined.                   |         |
+| Redundant AD DS         | This test displays fault tolerance between the AD DS machines.        |         |
+| Redundant DHCP          | This test displays fault tolerance between the DHCP machines.         |         |
+| Ansible Machines        | This test displays the ansible controller and nodes are configured.   |         |
+| Domain Join Util        | This test displays Util on the domain.                                |         |
+| Configured mgmt02       | This test displays the second management machines configuration.      |         |
+| Docker Service Deployed | This test displays usage of docker services.                          |         |
+| Ansible Services        | This test displays usage of ansible services.                         |         |
+| Ansible Users           | This test displays the usage of our ansible users.                    |         |
+| Group Policy            | This test displays our group policies.                                |         |
 
 
 # Network Diagram
