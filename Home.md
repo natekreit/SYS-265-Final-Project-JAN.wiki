@@ -28,5 +28,11 @@ Welcome to the SYS-265-Final-Project-JAN wiki!
 | Domain Users Created   | This test displays our domain users.                                  |         |
 | Domain Joined wks01-02 | This test displays both workstations domain joined.                   |         |
 | Redundant AD DS        | This test displays fault tolerance between the AD DS machines.        |         |
+| Redundant DHCP         | This test displays fault tolerance between the DHCP machines.         |         |
+| Ansible Machines       | This test displays the ansible controller and nodes are configured.   |         |
+| Domain Join Util       | This test displays Util on the domain.                                |         |
+| Configured mgmt02      | This test displays the second management machines configuration.      |         |
+
+
 
 # Network Diagram
