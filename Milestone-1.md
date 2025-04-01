@@ -43,5 +43,5 @@ Originally, the local administrator was signed in on management where the server
 
 ## DC1-2 redundancy
 ### Problem
-AD02 or DC2 can't be added to the domain.
+AD02/DC2 can't be added to the domain.
 ### Solution
