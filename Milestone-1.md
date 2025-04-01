@@ -18,6 +18,7 @@ After adding ad01 to the server manager, right-click on ad01 and click active di
 ![image](https://github.com/user-attachments/assets/e45b1939-fd36-4a94-9aa9-f29e09d7818e)
 
 ### wks02
+![image](https://github.com/user-attachments/assets/c974ee4c-0839-4e76-92f1-30fbf2994833)
 
 
 ## Redundant AD DS
