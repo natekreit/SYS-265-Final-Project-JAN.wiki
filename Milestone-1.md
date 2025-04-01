@@ -2,7 +2,7 @@
 | Task                   | Description                                                           | Testing |
 |------------------------|-----------------------------------------------------------------------|---------|
 | Routing Works          | This test ensures that all systems are connected and can communicate. | [Click Here](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Milestone-1#routing-works) |
-| Domain Users Created   | This test displays our domain users.                                  |         |
+| Domain Users Created   | This test displays our domain users.                                  | [Click Here](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Milestone-1#domain-users-created) |
 | Domain Joined wks01-02 | This test displays both workstations domain joined.                   |         |
 | Redundant AD DS        | This test displays fault tolerance between the AD DS machines.        |         |
 
