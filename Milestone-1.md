@@ -40,3 +40,8 @@ Switch the WAN and Upstream Gateway IP addresses.
 The error occurred when trying to add the domain controller to the server manager.
 ### Solution
 Originally, the local administrator was signed in on management where the server manager is, but by logging out and logging in as a domain admin, the domain controller can be added to the server manager. The error seemed to occur because of an authentication error caused by a local user trying to add the domain controller.
+
+## DC1-2 redundancy
+### Problem
+AD02 or DC2 can't be added to the domain.
+### Solution
