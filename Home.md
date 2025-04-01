@@ -34,10 +34,10 @@ Welcome to the SYS-265-Final-Project-JAN wiki!
 | Ansible Machines       | This test displays the ansible controller and nodes are configured.   | [Test Page](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Milestone-2#ansible-machines) |
 | Domain Join Util       | This test displays Util on the domain.                                | [Test Page](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Milestone-2#domain-join-util) |
 | Configured mgmt02      | This test displays the second management machines configuration.      | [Test Page](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Milestone-2#configured-mgmt02) |
-| Docker Service Deployed | This test displays usage of docker services.                          |         |
-| Ansible Services        | This test displays usage of ansible services.                         |         |
-| Ansible Users           | This test displays the usage of our ansible users.                    |         |
-| Group Policy            | This test displays our group policies.                                |         |
+| Docker Service Deployed | This test displays usage of docker services.                          | [Test Page](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Milestone-3#docker-service-deployed) |
+| Ansible Services        | This test displays usage of ansible services.                         | [Test Page](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Milestone-3#ansible-services) |
+| Ansible Users           | This test displays the usage of our ansible users.                    | [Test Page](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Milestone-3#ansible-users) |
+| Group Policy            | This test displays our group policies.                                | [Test Page](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Milestone-3#group-policy) |
 
 
 # Network Diagram
