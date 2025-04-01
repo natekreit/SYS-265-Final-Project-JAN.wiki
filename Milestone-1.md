@@ -7,6 +7,13 @@
 | Redundant AD DS        | This test displays fault tolerance between the AD DS machines.        |         |
 
 # Tests
+## Routing Works
+
+## Domain Users Created
+
+## Domain Joined wks01-02
+
+## Redundant AD DS
 
 
 # Issues
