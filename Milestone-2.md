@@ -1,7 +1,7 @@
 # RVTM
 | Task                   | Description                                                           | Testing |
 |------------------------|-----------------------------------------------------------------------|---------|
-| Redundant DHCP         | This test displays fault tolerance between the DHCP machines.         |         |
+| Redundant DHCP         | This test displays fault tolerance between the DHCP machines.         | [Test Page](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Milestone-2#redundant-dhcp) |
 | Ansible Machines       | This test displays the ansible controller and nodes are configured.   |         |
 | Domain Join Util       | This test displays Util on the domain.                                |         |
 | Configured mgmt02      | This test displays the second management machines configuration.      |         |
