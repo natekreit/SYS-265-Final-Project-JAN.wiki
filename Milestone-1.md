@@ -15,7 +15,7 @@ After adding ad01 to the server manager, right-click on ad01 and click active di
 
 ## Domain Joined wks01 and wks02
 ### wks01
-![image](https://github.com/user-attachments/assets/e45b1939-fd36-4a94-9aa9-f29e09d7818e)
+![image](https://github.com/user-attachments/assets/e45b1939-fd36-4a94-9aa9-f29e09d7818e)  
 To view if wks01 is added to the domain open control panel > System and Security > System.
 
 ### wks02
