@@ -26,10 +26,10 @@ Welcome to the SYS-265-Final-Project-JAN wiki!
 # RVTM
 | Task                    | Description                                                           | Testing |
 |-------------------------|-----------------------------------------------------------------------|---------|
-| Routing Works           | This test ensures that all systems are connected and can communicate. |         |
-| Domain Users Created    | This test displays our domain users.                                  |         |
-| Domain Joined wks01-02  | This test displays both workstations domain joined.                   |         |
-| Redundant AD DS         | This test displays fault tolerance between the AD DS machines.        |         |
+| Routing Works          | This test ensures that all systems are connected and can communicate. | [Test Page](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Milestone-1#routing-works) |
+| Domain Users Created   | This test displays our domain users.                                  | [Test Page](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Milestone-1#domain-users-created) |
+| Domain Joined wks01-02 | This test displays both workstations domain joined.                   | [Test Page](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Milestone-1#domain-joined-wks01-02) |
+| Redundant AD DS        | This test displays fault tolerance between the AD DS machines.        | [Test Page](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Milestone-1#redundant-ad-ds) |
 | Redundant DHCP          | This test displays fault tolerance between the DHCP machines.         |         |
 | Ansible Machines        | This test displays the ansible controller and nodes are configured.   |         |
 | Domain Join Util        | This test displays Util on the domain.                                |         |
