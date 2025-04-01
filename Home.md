@@ -40,4 +40,7 @@ Welcome to the SYS-265-Final-Project-JAN wiki!
 | Group Policy            | This test displays our group policies.                                | [Test Page](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Milestone-3#group-policy) |
 
 
-# Network Diagram
+# Network Diagrams
+## Finished Product
+
+## Progression
