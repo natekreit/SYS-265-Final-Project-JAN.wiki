@@ -44,3 +44,6 @@ Welcome to the SYS-265-Final-Project-JAN wiki!
 ## Finished Product
 
 ## Progression
+* [Network Diagram 1](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Milestone-1#network-diagram)
+* [Network Diagram 2](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Milestone-2#network-diagram)
+* [Network Diagram 3](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Milestone-3#network-diagram)
