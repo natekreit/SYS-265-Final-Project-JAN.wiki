@@ -8,7 +8,8 @@
 
 # Tests
 ## Routing Works
-![image](https://github.com/user-attachments/assets/c79e7bd5-9f90-4ded-b106-82af77691737)
+![image](https://github.com/user-attachments/assets/ac56b98d-6d0c-4ace-b178-bf3fd7096184)
+The script above pings all the machines by hostname.
 
 
 ## Domain Users Created
