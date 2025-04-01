@@ -51,3 +51,4 @@ Originally, the local administrator was signed in on management where the server
 ### Problem
 AD02/DC2 can't be added to the domain.
 ### Solution
+WAN, thats all I'm going to say... WAN.
