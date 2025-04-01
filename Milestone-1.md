@@ -8,7 +8,7 @@
 
 # Tests
 ## Routing Works
-![image](https://github.com/user-attachments/assets/ac56b98d-6d0c-4ace-b178-bf3fd7096184)
+![image](https://github.com/user-attachments/assets/ac56b98d-6d0c-4ace-b178-bf3fd7096184)  
 The script above pings all the machines by hostname.
 
 
