@@ -17,7 +17,8 @@
 
 
 # Network Diagram
-![Uploading image.png…]()
+![image](https://github.com/user-attachments/assets/13920cfa-8646-43c0-a144-9f4d402ea2b3)
+
 
 
 # Issues
