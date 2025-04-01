@@ -15,5 +15,6 @@
 
 ## Configured mgmt02
 
+# Network Diagram
 
 # Issues
