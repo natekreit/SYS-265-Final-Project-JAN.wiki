@@ -10,6 +10,8 @@
 ## Routing Works
 
 ## Domain Users Created
+![{68F86FAE-E05A-4A69-B580-F4849D57852E}](https://github.com/user-attachments/assets/4e701e80-ac33-4284-88b7-a060304824c5) <br>
+After adding ad01 to the server manager, right-click on ad01 and click active directory users and computers. right click on the users folder and add a new user.
 
 ## Domain Joined wks01-02
 
