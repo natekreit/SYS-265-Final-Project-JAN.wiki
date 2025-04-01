@@ -19,7 +19,7 @@ After adding ad01 to the server manager, right-click on ad01 and click active di
 To view if wks01 is added to the domain open control panel > System and Security > System.
 
 ### wks02
-![image](https://github.com/user-attachments/assets/c974ee4c-0839-4e76-92f1-30fbf2994833)
+![image](https://github.com/user-attachments/assets/c974ee4c-0839-4e76-92f1-30fbf2994833)  
 To view if wks02 is added to the domain open control panel > System and Security > System.
 
 
