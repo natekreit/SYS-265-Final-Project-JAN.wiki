@@ -7,5 +7,13 @@
 | Configured mgmt02      | This test displays the second management machines configuration.      |         |
 
 # Tests
+## Redundant DHCP
+
+## Ansible Machines
+
+## Domain Join Util
+
+## Configured mgmt02
+
 
 # Issues
