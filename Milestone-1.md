@@ -17,7 +17,7 @@
 
 
 # Network Diagram
-![image](https://github.com/user-attachments/assets/13920cfa-8646-43c0-a144-9f4d402ea2b3)
+![image](https://github.com/user-attachments/assets/af2b118e-f55c-4b65-b6ab-e39dc7aebe9c)
 
 
 
