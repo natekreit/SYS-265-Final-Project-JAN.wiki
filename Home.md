@@ -30,10 +30,10 @@ Welcome to the SYS-265-Final-Project-JAN wiki!
 | Domain Users Created   | This test displays our domain users.                                  | [Test Page](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Milestone-1#domain-users-created) |
 | Domain Joined wks01-02 | This test displays both workstations domain joined.                   | [Test Page](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Milestone-1#domain-joined-wks01-02) |
 | Redundant AD DS        | This test displays fault tolerance between the AD DS machines.        | [Test Page](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Milestone-1#redundant-ad-ds) |
-| Redundant DHCP          | This test displays fault tolerance between the DHCP machines.         |         |
-| Ansible Machines        | This test displays the ansible controller and nodes are configured.   |         |
-| Domain Join Util        | This test displays Util on the domain.                                |         |
-| Configured mgmt02       | This test displays the second management machines configuration.      |         |
+| Redundant DHCP         | This test displays fault tolerance between the DHCP machines.         | [Test Page](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Milestone-2#redundant-dhcp) |
+| Ansible Machines       | This test displays the ansible controller and nodes are configured.   | [Test Page](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Milestone-2#ansible-machines) |
+| Domain Join Util       | This test displays Util on the domain.                                | [Test Page](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Milestone-2#domain-join-util) |
+| Configured mgmt02      | This test displays the second management machines configuration.      | [Test Page](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Milestone-2#configured-mgmt02) |
 | Docker Service Deployed | This test displays usage of docker services.                          |         |
 | Ansible Services        | This test displays usage of ansible services.                         |         |
 | Ansible Users           | This test displays the usage of our ansible users.                    |         |
