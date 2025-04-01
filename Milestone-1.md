@@ -8,6 +8,8 @@
 
 # Tests
 ## Routing Works
+![image](https://github.com/user-attachments/assets/c79e7bd5-9f90-4ded-b106-82af77691737)
+
 
 ## Domain Users Created
 ![{68F86FAE-E05A-4A69-B580-F4849D57852E}](https://github.com/user-attachments/assets/4e701e80-ac33-4284-88b7-a060304824c5) <br>
