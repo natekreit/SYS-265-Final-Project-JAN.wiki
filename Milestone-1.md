@@ -22,6 +22,9 @@ To view if wks01 is added to the domain open control panel > System and Security
 ![image](https://github.com/user-attachments/assets/c974ee4c-0839-4e76-92f1-30fbf2994833)  
 To view if wks02 is added to the domain open control panel > System and Security > System.
 
+### Setup
+Add the workstations to DNS records. Change the workstations from workgroup to the domain. Restart workstations.
+
 
 ## Redundant AD DS
 
