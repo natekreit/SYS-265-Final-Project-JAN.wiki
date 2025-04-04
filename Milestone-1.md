@@ -32,7 +32,7 @@ Add the workstations to DNS records. Change the workstations from workgroup to t
 
 
 ## Redundant AD DS
-![image](https://github.com/user-attachments/assets/6e21e7bf-2599-431e-996e-8b8df4f706b7)  
+![image](https://github.com/user-attachments/assets/8be74813-9a55-4f3d-9241-c7134c869b0d)  
 The screenshot above displays our redundant domain controller. This can be seen with the primary domain controller off and the secondary domain controller on. By using the "Resolve-DnsName [Hostname]" command you can see if the DNS service is working.
 
 
