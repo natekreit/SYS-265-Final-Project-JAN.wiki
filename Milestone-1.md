@@ -32,11 +32,13 @@ Add the workstations to DNS records. Change the workstations from workgroup to t
 
 
 ## Redundant AD DS
+![image](https://github.com/user-attachments/assets/6e21e7bf-2599-431e-996e-8b8df4f706b7)  
+The screenshot above displays our redundant domain controller. This can be seen with the primary domain controller off and the secondary domain controller on. By using the "Resolve-DnsName [Hostname]" command you can see if the DNS service is working.
 
 
 # Network Diagram
-![image](https://github.com/user-attachments/assets/af2b118e-f55c-4b65-b6ab-e39dc7aebe9c)
-
+![image](https://github.com/user-attachments/assets/af2b118e-f55c-4b65-b6ab-e39dc7aebe9c)  
+The diagram above is our setup after milestone 1.
 
 
 # Issues
@@ -53,7 +55,11 @@ The error occurred when trying to add the domain controller to the server manage
 Originally, the local administrator was signed in on management where the server manager is, but by logging out and logging in as a domain admin, the domain controller can be added to the server manager. The error seemed to occur because of an authentication error caused by a local user trying to add the domain controller.
 
 ## DC1-2 redundancy
-### Problem
+### Problem 1
 AD02/DC2 can't be added to the domain.
-### Solution
+### Solution 1
 WAN, thats all I'm going to say... WAN.
+### Problem 2
+Redundancy was not working when the domain controller was turned off.
+### Solution 2
+Redundancy was working, the nslookup command does not look for the alternate DNS server. To prove redundancy we used the "Resolve-DnsName [Hostname]" command.
