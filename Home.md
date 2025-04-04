@@ -16,7 +16,7 @@ Welcome to the SYS-265-Final-Project-JAN wiki!
 | ad01-jan        | 172.16.1.12  | Server 2019 Core  | Domain Controller           | Administrator        | jan-adm, jan  |
 | ad02-jan        | 172.16.1.13  | Server 2019 Core  | Domain Controller           | Administrator        |               |
 | mgmt01-jan      | 172.16.1.14  | Server 2019 GUI   | Active Directory Controller | jan-loc              |               |
-| mgmt02-jan      | 172.16.1.16  | Ubuntu            | Active Directory Controller | jan                  |               |
+| mgmt02-jan      | 172.16.1.16  | Ubuntu            | Controls ansible hosts      | jan                  |               |
 | docker01-jan    | 172.16.1.5   | Ubuntu            | Hosting Docker              |                      |               |
 | dfs01-jan       | TBD          | Server 2019 Core  | File System                 |                      |               |
 | dfs02-jan       | TBD          | Server 2019 Core  | File System                 |                      |               |
