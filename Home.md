@@ -21,6 +21,8 @@ Welcome to the SYS-265-Final-Project-JAN wiki!
 | dfs01-jan       | TBD          | Server 2019 Core  | File System                 |                      |               |
 | dfs02-jan       | TBD          | Server 2019 Core  | File System                 |                      |               |
 | util01-jan      | 172.16.1.15  | Rocky 8           | Testing                     | root,                |               |
+| dhcp01-jan      | 172.16.1.10  | Rocky 8           | Dynamic Host Config Proto   | root,                |               |
+| dhcp02-jan      | 172.16.1.11  | Rocky 8           | DHCP redundancy             | root,                |               |
 
 
 # RVTM
