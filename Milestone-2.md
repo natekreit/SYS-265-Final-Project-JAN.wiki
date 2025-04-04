@@ -12,6 +12,8 @@
 ## Ansible Machines
 
 ## Domain Join Util
+![image](https://github.com/user-attachments/assets/26a16ee9-4c0f-4d0e-b0ef-7216c1d4315f)
+The screenshot above displays the first sign in for the domain admin on the Util workstation. This proves it is domain joined.
 
 ## Configured mgmt02
 
