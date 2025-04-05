@@ -19,7 +19,9 @@ This test displays the primary DHCP machine being powered off and the secondary 
 The screenshot above displays the first sign in for the domain admin on the Util workstation. This proves it is domain joined.
 
 ## Configured mgmt02
-
+![image](https://github.com/user-attachments/assets/f87a28c2-f9c3-44d0-b9ed-cc4f78dbfad4)
+![image](https://github.com/user-attachments/assets/6750cefd-b5ba-4bf0-8179-f981d0b8e641)
+These screenshots above show that mgmt02 was properly configured through IP and domain and was able to have a passwordless SSH connection to both DHCP01-JAN and DCHP02-JAN which are both of our ansible nodes that we will be using. 
 
 # Network Diagram
 
