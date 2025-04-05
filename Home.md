@@ -11,8 +11,8 @@ Welcome to the SYS-265-Final-Project-JAN wiki!
 | WAN             | 10.0.17.50   | PFSense           |                             |                      |               |
 | WAN Upstream    | 10.0.17.2    | PFSense           |                             |                      |               |
 | fw01-jan  LAN   | 172.16.1.2   | PFSense           | Connection from LAN to WAN  | Admin                |               |
-| wks01-jan       | 172.16.1.101 | Windows 10        | Workstation                 | jan-loc,             |               |
-| wks02-jan       | 172.16.1.102 | Windows 10        | Workstation                 | jan-loc,             |               |
+| wks01-jan       | 172.16.1.100 | Windows 10        | Workstation                 | jan-loc,             |               |
+| wks02-jan       | 172.16.1.101 | Windows 10        | Workstation                 | jan-loc,             |               |
 | ad01-jan        | 172.16.1.12  | Server 2019 Core  | Domain Controller           | Administrator        | jan-adm, jan  |
 | ad02-jan        | 172.16.1.13  | Server 2019 Core  | Domain Controller           | Administrator        |               |
 | mgmt01-jan      | 172.16.1.14  | Server 2019 GUI   | Active Directory Controller | jan-loc              |               |
