@@ -29,4 +29,8 @@ These screenshots above show that mgmt02 was properly configured through IP and 
 
 
 # Issues
-## Problem:
+## Domain joining issues on Docker01 and revert
+### Problem
+When running the realm discover command to look for the domain, it didn't find it. In an attempt to fix it, the command "sudo ln -sf /run/systemd/resolve/resolv.conf /etc/resolv.conf" was run, and it broke the network configuration, which resulted in a revert to snapshot.
+### Solution
+After the revert was finished, the system was configured like done previously, this time though, NetworkManager, or nmtui, was installed and configured to work on docker01 which allowed for easy network configuration and domain joining.
