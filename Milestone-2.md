@@ -8,8 +8,11 @@
 
 # Tests
 ## Redundant DHCP
+![image](https://github.com/user-attachments/assets/07730f31-0044-4810-91ff-d2b2a0759cf7)  
+This test displays the primary DHCP machine being powered off and the secondary staying on. Then the IP configuration is released and renewed to refresh.
 
 ## Ansible Machines
+
 
 ## Domain Join Util
 ![image](https://github.com/user-attachments/assets/26a16ee9-4c0f-4d0e-b0ef-7216c1d4315f)  
@@ -17,6 +20,8 @@ The screenshot above displays the first sign in for the domain admin on the Util
 
 ## Configured mgmt02
 
+
 # Network Diagram
+
 
 # Issues
