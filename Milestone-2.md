@@ -12,7 +12,8 @@
 This test displays the primary DHCP machine being powered off and the secondary staying on. Then the IP configuration is released and renewed to refresh.
 
 ## Ansible Machines
-
+![image](https://github.com/user-attachments/assets/5edeb87b-d349-4db9-b1eb-22fb100b8866)
+This screenshot displays our ansible controller pinging all desktops that were input into our inventory.txt file which is currently just the two ansible nodes, being dhcp01-jan and dhcp02-jab. This shows that both the ansible controller and nodes were both configured properly. 
 
 ## Domain Join Util
 ![image](https://github.com/user-attachments/assets/26a16ee9-4c0f-4d0e-b0ef-7216c1d4315f)  
