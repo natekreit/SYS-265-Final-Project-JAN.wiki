@@ -18,11 +18,11 @@ Welcome to the SYS-265-Final-Project-JAN wiki!
 | mgmt01-jan      | 172.16.1.14  | Server 2019 GUI   | Active Directory Controller | jan-loc              |               |
 | mgmt02-jan      | 172.16.1.16  | Ubuntu            | Controls ansible hosts      | jan, deployer        |               |
 | docker01-jan    | 172.16.1.5   | Ubuntu            | Hosting Docker              | jan-loc              |               |
-| dfs01-jan       | 172.17.1.102 | Server 2019 Core  | File System                 | deployer             |               |
-| dfs02-jan       | 172.16.1.103 | Server 2019 Core  | File System                 | deployer             |               |
+| dfs01-jan       | 172.17.1.102 | Server 2019 Core  | File System                 | Administrator        |               |
+| dfs02-jan       | 172.16.1.103 | Server 2019 Core  | File System                 | Administrator        |               |
 | util01-jan      | 172.16.1.15  | Rocky 8           | Testing                     | root,                |               |
-| dhcp01-jan      | 172.16.1.10  | Rocky 8           | Dynamic Host Config Proto   | root,                |               |
-| dhcp02-jan      | 172.16.1.11  | Rocky 8           | DHCP redundancy             | root,                |               |
+| dhcp01-jan      | 172.16.1.10  | Rocky 8           | Dynamic Host Config Proto   | root, deployer       |               |
+| dhcp02-jan      | 172.16.1.11  | Rocky 8           | DHCP redundancy             | root, deployer       |               |
 
 
 # RVTM
