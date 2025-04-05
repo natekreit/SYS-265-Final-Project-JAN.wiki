@@ -25,6 +25,7 @@ The screenshot above displays the first sign in for the domain admin on the Util
 These screenshots above show that mgmt02 was properly configured through IP and domain and was able to have a passwordless SSH connection to both DHCP01-JAN and DCHP02-JAN which are both of our ansible nodes that we will be using. 
 
 # Network Diagram
+![image](https://github.com/user-attachments/assets/0cffe472-a8fa-43a3-bf96-946e30ffca67)
 
 
 # Issues
