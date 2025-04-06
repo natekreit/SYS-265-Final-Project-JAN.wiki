@@ -1,6 +1,8 @@
 Welcome to the SYS-265-Final-Project-JAN wiki!  
 Members of this project:  
-
+[Jeffrey Hill](https://github.com/jeffreyhill8)
+[Alexander Reinsburrow](https://github.com/SlushierPuma7)
+[Nathan Kreit](https://github.com/natekreit)
 
 # Milestones
 * [Milestone 1](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Milestone-1)
