@@ -14,7 +14,8 @@
 ## Ansible Users
 
 ## Group Policy
-
+![image](https://github.com/user-attachments/assets/01d74c40-3360-4e37-abb9-295d1ce51eac)
+This displays that wks01 is able to remote desktop to wks02.
 
 # Network Diagram
 
