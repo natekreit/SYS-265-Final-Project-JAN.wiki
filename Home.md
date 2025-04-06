@@ -1,4 +1,7 @@
-Welcome to the SYS-265-Final-Project-JAN wiki!
+Welcome to the SYS-265-Final-Project-JAN wiki!  
+Members of this project:  
+
+
 # Milestones
 * [Milestone 1](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Milestone-1)
 * [Milestone 2](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Milestone-2)
