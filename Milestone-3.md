@@ -12,7 +12,7 @@
 ## Ansible Services
 
 ## Ansible Users
-![image](https://github.com/user-attachments/assets/723a1e90-17b9-464d-8a76-4a0d117a5743)
+![image](https://github.com/user-attachments/assets/5197c25e-5a35-40b4-bdb5-75d98eca3886)
 This screenshot above shows our first user creation playbook we created where it is creating sudo users for our Linux boxes. 
 ![image](https://github.com/user-attachments/assets/66016c47-09bd-49f7-b074-79369eaecc8a)
 We can see in the image above our management2 machine running our linux_user.yml file which ends up running successfully which properly creates a user on both DHCP0 and DHCP02 named ansible. 
