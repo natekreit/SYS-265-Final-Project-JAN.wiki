@@ -33,6 +33,6 @@ This displays that wks01 is able to remote desktop to wks02.
 
 
 # Network Diagram
-
+![image](https://github.com/user-attachments/assets/0cffe472-a8fa-43a3-bf96-946e30ffca67)
 
 # Issues
