@@ -29,9 +29,10 @@ This displays that wks01 is able to remote desktop to wks02.
 
 
 ### Corporate wallpaper
-![image](https://github.com/user-attachments/assets/0abdc503-3e0d-4296-9232-af8021c0625e)
-Above shows that the desktop wallpaper setting is enabled.
-
+![image](https://github.com/user-attachments/assets/0abdc503-3e0d-4296-9232-af8021c0625e)  
+Above shows that the desktop wallpaper setting is enabled.  
+![image](https://github.com/user-attachments/assets/e2ba41e1-1a0a-4019-8ee4-a7613b641585)  
+You can see the wallpaper file being shared in the screenshot above.
 
 # Network Diagram
 ![image](https://github.com/user-attachments/assets/0cffe472-a8fa-43a3-bf96-946e30ffca67)
