@@ -35,6 +35,7 @@ Above shows that the desktop wallpaper setting is enabled.
 You can see the wallpaper file being shared in the screenshot above.
 
 # Network Diagram
-![image](https://github.com/user-attachments/assets/0cffe472-a8fa-43a3-bf96-946e30ffca67)
+![image](https://github.com/user-attachments/assets/781bcd46-607a-44b9-b5ad-fda5290db15d)
+
 
 # Issues
