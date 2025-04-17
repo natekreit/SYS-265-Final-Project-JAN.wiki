@@ -35,7 +35,8 @@ This displays that wks01 is able to remote desktop to wks02.
 ### DFS User Files
 ![image](https://github.com/user-attachments/assets/2511609a-0515-4d8b-883d-cf2cb084da75)  
 The screenshot above displays that the user information being stored on the remote file share.
-
+![image](https://github.com/user-attachments/assets/1e3b84a5-9ca5-4866-b353-fe6f2083f7f4)  
+As you can see both users are in this shared system.
 
 ### Corporate wallpaper
 ![image](https://github.com/user-attachments/assets/0abdc503-3e0d-4296-9232-af8021c0625e)  
