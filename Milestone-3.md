@@ -32,7 +32,9 @@ The image above shows proof that a domain user name ansible was properly created
 ![image](https://github.com/user-attachments/assets/01d74c40-3360-4e37-abb9-295d1ce51eac)  
 This displays that wks01 is able to remote desktop to wks02.
 
-### DFS
+### DFS User Files
+![image](https://github.com/user-attachments/assets/2511609a-0515-4d8b-883d-cf2cb084da75)  
+The screenshot above displays that the user information being stored on the remote file share.
 
 
 ### Corporate wallpaper
