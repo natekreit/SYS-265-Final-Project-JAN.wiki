@@ -49,3 +49,9 @@ You can see the wallpaper file being shared in the screenshot above.
 
 
 # Issues
+## GPO Stuff
+### Problem
+We had trouble finding the right configuration for putting the user files on the file share.
+
+### Solution
+We had the right configurations but missed the right directory for the file redirectory.
