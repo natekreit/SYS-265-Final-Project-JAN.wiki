@@ -64,14 +64,18 @@ This workstation is configured completely by DHCP. The DHCP configuration can be
 
 # dhcp01-jan
 ## Usage
+This machine has two functions, one being that is gives workstations on the domain network addresses. The second is that it's an ansible node for the management 2 controller.
 
 ## Network Configuration
+![image](https://github.com/user-attachments/assets/9040cf3e-66be-4081-867d-4c9b2b28a4a7)  
 
 
 # dhcp02-jan
 ## Usage
+This machine has two functions, one being that is gives workstations on the domain network addresses. The second is that it's an ansible node for the management 2 controller.
 
 ## Network Configuration
+![image](https://github.com/user-attachments/assets/a4fd82e0-9306-4f9c-83d8-5ed702323460)  
 
 
 # dfs01-jan
