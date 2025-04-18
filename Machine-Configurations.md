@@ -24,32 +24,75 @@ This is the second Domain Controller and it does the same thing as the first one
 ![image](https://github.com/user-attachments/assets/7def9104-83a5-4cae-a4d1-8a625794e8b2)  
 The IP address used for this machine is 172.16.1.13 and the domain is jan.local.
 
+
 # mgmt01-jan
+## Usage
+This machine is our Active Directory controller for our servers.
+
+## Network Configuration
+![image](https://github.com/user-attachments/assets/2af66227-b3d8-4f96-ac5f-8c17d764d139)  
+This machine uses the above network configuration.
 
 
 # mgmt02-jan
+## Usage
+This management machine is used to control our ansible nodes dhcp1 and dhcp2.
+
+## Network Configuration
+[Add Image]
 
 
 # wks01-jan
+## Usage
+This machine is one of our workstations for users to do work on and for us to test Group Policies on.
+
+## Network Configuration
+![image](https://github.com/user-attachments/assets/70f70999-93cb-432f-80d8-eb1796f0c40c)  
+This workstation is configured completely by DHCP. The DHCP configuration can be seen below.
+[Add Image of DHCP config file]
 
 
 # wks02-jan
+## Usage
+This is another workstation just like the one above. It is and functions the same as the one above.
+
+## Network Configuration
+![image](https://github.com/user-attachments/assets/70f70999-93cb-432f-80d8-eb1796f0c40c)  
+This workstation is configured completely by DHCP. The DHCP configuration can be seen below.
+[Add Image of DHCP config file]
 
 
 # dhcp01-jan
+## Usage
+
+## Network Configuration
 
 
 # dhcp02-jan
+## Usage
+
+## Network Configuration
 
 
 # dfs01-jan
+## Usage
+
+## Network Configuration
 
 
 # dfs02-jan
+## Usage
+
+## Network Configuration
 
 
 # util01-jan
+## Usage
+
+## Network Configuration
 
 
 # docker01-jan
+## Usage
 
+## Network Configuration
