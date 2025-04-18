@@ -16,18 +16,18 @@ Members of this project:
 | WAN             | 10.0.17.50   | PFSense           |                             |                      |               |
 | WAN Upstream    | 10.0.17.2    | PFSense           |                             |                      |               |
 | fw01-jan  LAN   | 172.16.1.2   | PFSense           | Connection from LAN to WAN  | Admin                |               | [Link](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Machine-Configurations#fw01-jan) |
-| wks01-jan       | 172.16.1.100 | Windows 10        | Workstation                 | jan-loc,             |               | [Link](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Machine-Configurations#ad01-jan)
-| wks02-jan       | 172.16.1.101 | Windows 10        | Workstation                 | jan-loc,             |               |
-| ad01-jan        | 172.16.1.12  | Server 2019 Core  | Domain Controller           | Administrator        | jan-adm, jan  |
-| ad02-jan        | 172.16.1.13  | Server 2019 Core  | Domain Controller           | Administrator        |               |
-| mgmt01-jan      | 172.16.1.14  | Server 2019 GUI   | Active Directory Controller | jan-loc              |               |
-| mgmt02-jan      | 172.16.1.16  | Ubuntu            | Controls ansible hosts      | jan, deployer        |               |
-| docker01-jan    | 172.16.1.5   | Ubuntu            | Hosting Docker              | jan-loc              |               |
-| dfs01-jan       | 172.17.1.102 | Server 2019 Core  | File System                 | Administrator        |               |
-| dfs02-jan       | 172.16.1.103 | Server 2019 Core  | File System                 | Administrator        |               |
-| util01-jan      | 172.16.1.15  | Rocky 8           | Testing                     | root,                |               |
-| dhcp01-jan      | 172.16.1.10  | Rocky 8           | Dynamic Host Config Proto   | root, deployer       |               |
-| dhcp02-jan      | 172.16.1.11  | Rocky 8           | DHCP redundancy             | root, deployer       |               |
+| wks01-jan       | 172.16.1.100 | Windows 10        | Workstation                 | jan-loc,             |               | [Link](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Machine-Configurations#wks01-jan) |
+| wks02-jan       | 172.16.1.101 | Windows 10        | Workstation                 | jan-loc,             |               | [Link](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Machine-Configurations#wks02-jan) |
+| ad01-jan        | 172.16.1.12  | Server 2019 Core  | Domain Controller           | Administrator        | jan-adm, jan  | [Link](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Machine-Configurations#ad01-jan) |
+| ad02-jan        | 172.16.1.13  | Server 2019 Core  | Domain Controller           | Administrator        |               | [Link](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Machine-Configurations#ad02-jan) |
+| mgmt01-jan      | 172.16.1.14  | Server 2019 GUI   | Active Directory Controller | jan-loc              |               | [Link](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Machine-Configurations#mgmt01-jan) |
+| mgmt02-jan      | 172.16.1.16  | Ubuntu            | Controls ansible hosts      | jan, deployer        |               | [Link](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Machine-Configurations#mgmt02-jan) |
+| docker01-jan    | 172.16.1.5   | Ubuntu            | Hosting Docker              | jan-loc              |               | [Link](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Machine-Configurations#docker01-jan) |
+| dfs01-jan       | 172.17.1.102 | Server 2019 Core  | File System                 | Administrator        |               | [Link](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Machine-Configurations#dfs01-jan) |
+| dfs02-jan       | 172.16.1.103 | Server 2019 Core  | File System                 | Administrator        |               | [Link](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Machine-Configurations#dhcp02-jan) |
+| util01-jan      | 172.16.1.15  | Rocky 8           | Testing                     | root,                |               | [Link](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Machine-Configurations#util01-jan) |
+| dhcp01-jan      | 172.16.1.10  | Rocky 8           | Dynamic Host Config Proto   | root, deployer       |               | [Link](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Machine-Configurations#dhcp01-jan)
+| dhcp02-jan      | 172.16.1.11  | Rocky 8           | DHCP redundancy             | root, deployer       |               | [Link](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Machine-Configurations#dfs02-jan)
 
 
 # RVTM
