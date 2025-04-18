@@ -11,8 +11,8 @@ Members of this project:
 
 
 # Network Documentation
-| Connection      | IP address   | OS Version        | Usage                       | Local Users          | Domain Users  | More Details |
-|-----------------|--------------|-------------------|-----------------------------|----------------------|---------------|--------------|
+| Connection      | IP address   | OS Version        | Usage                       | Local Users          | Domain Users  | Details |
+|-----------------|--------------|-------------------|-----------------------------|----------------------|---------------|---------|
 | WAN             | 10.0.17.50   | PFSense           |                             |                      |               |
 | WAN Upstream    | 10.0.17.2    | PFSense           |                             |                      |               |
 | fw01-jan  LAN   | 172.16.1.2   | PFSense           | Connection from LAN to WAN  | Admin                |               | [Link](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Machine-Configurations#fw01-jan) |
