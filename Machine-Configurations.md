@@ -39,7 +39,8 @@ This machine uses the above network configuration.
 This management machine is used to control our ansible nodes dhcp1 and dhcp2.
 
 ## Network Configuration
-[Add Image]
+![image](https://github.com/user-attachments/assets/be4fe623-55fa-43a5-8eeb-b1373e1e7f27)  
+[Add Description]
 
 
 # wks01-jan
@@ -67,7 +68,8 @@ This workstation is configured completely by DHCP. The DHCP configuration can be
 This machine has two functions, one being that is gives workstations on the domain network addresses. The second is that it's an ansible node for the management 2 controller.
 
 ## Network Configuration
-![image](https://github.com/user-attachments/assets/9040cf3e-66be-4081-867d-4c9b2b28a4a7)  
+![image](https://github.com/user-attachments/assets/27713314-e7f0-4c35-bec0-069c0b37a2c2)  
+[Add Description]
 
 
 # dhcp02-jan
@@ -76,27 +78,39 @@ This machine has two functions, one being that is gives workstations on the doma
 
 ## Network Configuration
 ![image](https://github.com/user-attachments/assets/a4fd82e0-9306-4f9c-83d8-5ed702323460)  
+[Add Description]
 
 
 # dfs01-jan
 ## Usage
+This machine is used for the file share on the domain. Users files are stored on this machine.
 
 ## Network Configuration
+![image](https://github.com/user-attachments/assets/b70b03b3-d2cc-404a-9da5-1ac57096b494)  
+[Add Description]
 
 
 # dfs02-jan
 ## Usage
+This is a redundant machine for the other DFS machine. It does the same exact thing but is a backup in case the other fails.
 
 ## Network Configuration
+![image](https://github.com/user-attachments/assets/d27b5efa-6cd8-4573-a337-b8e30fb65f85)  
+[Add Description]
 
 
 # util01-jan
 ## Usage
+This machine is used for ansible testing because it is a linux machine.
 
 ## Network Configuration
+![image](https://github.com/user-attachments/assets/9ad680da-efd9-4c58-8519-da290293eae3)  
+[Add Description]
 
 
 # docker01-jan
 ## Usage
+This machine is used to deploy our docker projects.
 
 ## Network Configuration
+
