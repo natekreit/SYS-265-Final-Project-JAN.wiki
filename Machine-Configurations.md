@@ -49,8 +49,8 @@ This machine is one of our workstations for users to do work on and for us to te
 
 ## Network Configuration
 ![image](https://github.com/user-attachments/assets/70f70999-93cb-432f-80d8-eb1796f0c40c)  
-This workstation is configured completely by DHCP. The DHCP configuration can be seen below.
-[Add Image of DHCP config file]
+This workstation is configured completely by DHCP. The DHCP configuration can be seen below.  
+![image](https://github.com/user-attachments/assets/ff5f39e7-49bd-446c-b765-e6aa619d7c16)
 
 
 # wks02-jan
@@ -65,7 +65,10 @@ This workstation is configured completely by DHCP. The DHCP configuration can be
 
 # dhcp01-jan
 ## Usage
-This machine has two functions, one being that is gives workstations on the domain network addresses. The second is that it's an ansible node for the management 2 controller.
+This machine has two functions, one being that is gives workstations on the domain network addresses. The second is that it's an ansible node for the management 2 controller.  
+![image](https://github.com/user-attachments/assets/0a9f5db4-e469-40c9-a0a1-3dcfdf4f4374)  
+Above you can see the configuration for any machine using DHCP from this machine.
+
 
 ## Network Configuration
 ![image](https://github.com/user-attachments/assets/27713314-e7f0-4c35-bec0-069c0b37a2c2)  
@@ -113,4 +116,5 @@ This machine is used for ansible testing because it is a linux machine.
 This machine is used to deploy our docker projects.
 
 ## Network Configuration
-
+![image](https://github.com/user-attachments/assets/eb979b39-260c-4783-92de-ee3f255467f9)  
+[Add Description]
