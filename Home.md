@@ -11,12 +11,12 @@ Members of this project:
 
 
 # Network Documentation
-| Connection      | IP address   | OS Version        | Usage                       | Local Users          | Domain Users  |
-|-----------------|--------------|-------------------|-----------------------------|----------------------|---------------|
+| Connection      | IP address   | OS Version        | Usage                       | Local Users          | Domain Users  | More Details |
+|-----------------|--------------|-------------------|-----------------------------|----------------------|---------------|--------------|
 | WAN             | 10.0.17.50   | PFSense           |                             |                      |               |
 | WAN Upstream    | 10.0.17.2    | PFSense           |                             |                      |               |
-| fw01-jan  LAN   | 172.16.1.2   | PFSense           | Connection from LAN to WAN  | Admin                |               |
-| wks01-jan       | 172.16.1.100 | Windows 10        | Workstation                 | jan-loc,             |               |
+| fw01-jan  LAN   | 172.16.1.2   | PFSense           | Connection from LAN to WAN  | Admin                |               | [Link](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Machine-Configurations#fw01-jan) |
+| wks01-jan       | 172.16.1.100 | Windows 10        | Workstation                 | jan-loc,             |               | [Link](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/Machine-Configurations#ad01-jan)
 | wks02-jan       | 172.16.1.101 | Windows 10        | Workstation                 | jan-loc,             |               |
 | ad01-jan        | 172.16.1.12  | Server 2019 Core  | Domain Controller           | Administrator        | jan-adm, jan  |
 | ad02-jan        | 172.16.1.13  | Server 2019 Core  | Domain Controller           | Administrator        |               |
