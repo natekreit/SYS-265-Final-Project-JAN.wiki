@@ -11,18 +11,18 @@
 ![{CD6C1A2F-ED11-49E4-B44B-F1605133C1F7}](https://github.com/user-attachments/assets/b8eae502-9197-4c5e-9d88-a4bae3c49fd7)
 
 ## Ansible Services
-![image](https://github.com/user-attachments/assets/9075f4dc-d703-4eaa-88ec-14a9e04824a4)
+![image](https://github.com/user-attachments/assets/9075f4dc-d703-4eaa-88ec-14a9e04824a4) \
 The screenshot above shows my apt_services.yml playbook which is an ansible playbook that once run using apt install in order to install firefox onto our docker machine. 
-![image](https://github.com/user-attachments/assets/143bcf77-2a6f-4732-9276-08999121f7ca)
+![image](https://github.com/user-attachments/assets/143bcf77-2a6f-4732-9276-08999121f7ca) \
 This screenshot above shows our apt_services.yml playbook successfully running and installing firefox onto our docker machine. 
-![image](https://github.com/user-attachments/assets/5b0e1e0d-4811-4748-821c-5fc9407d19a5)
+![image](https://github.com/user-attachments/assets/5b0e1e0d-4811-4748-821c-5fc9407d19a5) \
 This screenshot shows proof that firefox did indeed get added onto Docker 
 
-![image](https://github.com/user-attachments/assets/1bd97337-fda9-404f-b14e-7f92e6debea0)
+![image](https://github.com/user-attachments/assets/1bd97337-fda9-404f-b14e-7f92e6debea0) \
 The screenshot above shows my yum_services.yml playbook which is an ansible playbook that once run using yum install in order to install firefox onto our util machine. 
-![image](https://github.com/user-attachments/assets/de6cf1a8-87a0-49cc-acda-8e1f7420838d)
+![image](https://github.com/user-attachments/assets/de6cf1a8-87a0-49cc-acda-8e1f7420838d) \
 This screenshot above shows our yum_services.yml playbook successfully running and installing firefox onto our util machine. 
-![image](https://github.com/user-attachments/assets/45fb0fad-3e33-4fb5-b27e-05814cacfaac)
+![image](https://github.com/user-attachments/assets/45fb0fad-3e33-4fb5-b27e-05814cacfaac) \
 This screenshot shows proof that firefox did indeed get added onto Util
 
 ## Ansible Users
