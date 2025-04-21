@@ -1,0 +1,10 @@
+## Usage
+This is a redundant machine for the other DFS machine. It does the same exact thing but is a backup in case the other fails.
+
+## Network Configuration
+![image](https://github.com/user-attachments/assets/d27b5efa-6cd8-4573-a337-b8e30fb65f85)  
+As you can see above the IP address for this machine is 172.16.1.103 and was configured via DHCP.
+
+## Server Roles
+![image](https://github.com/user-attachments/assets/a5c3c9ad-afe8-4a92-a774-904520260577)  
+This server has the same services as the last DFS server (dfs01-jan).
