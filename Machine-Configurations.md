@@ -109,6 +109,7 @@ As you can see above the IP address for this machine is 172.16.1.102 and was con
 ![image](https://github.com/user-attachments/assets/1f706d5d-9718-4807-9b0f-5bcc47481aee)  
 This server has different file share services in use.
 
+
 # dfs02-jan
 ## Usage
 This is a redundant machine for the other DFS machine. It does the same exact thing but is a backup in case the other fails.
