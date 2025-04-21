@@ -15,6 +15,10 @@ The Domain Controller 1 machine is used to keep track of the machines on the dom
 ![image](https://github.com/user-attachments/assets/b553c391-7311-4abc-b0a9-d3ef2034122c)  
 The IP address used for this machine is 172.16.1.12 and the domain is jan.local.
 
+## Server Roles
+![image](https://github.com/user-attachments/assets/819dc52e-6020-4702-84e5-e5dc66048558)  
+This server had AD, DNS, and file share services installed on it.
+
 
 # ad02-jan
 ## Usage
@@ -24,6 +28,10 @@ This is the second Domain Controller and it does the same thing as the first one
 ![image](https://github.com/user-attachments/assets/7def9104-83a5-4cae-a4d1-8a625794e8b2)  
 The IP address used for this machine is 172.16.1.13 and the domain is jan.local.
 
+## Server Roles
+![image](https://github.com/user-attachments/assets/6012b7bd-e4b7-426b-b5d3-fb94cd541fb8)  
+This server has the same roles as the other domain controller (ad01-jan).
+
 
 # mgmt01-jan
 ## Usage
@@ -32,6 +40,10 @@ This machine is our Active Directory controller for our servers.
 ## Network Configuration
 ![image](https://github.com/user-attachments/assets/2af66227-b3d8-4f96-ac5f-8c17d764d139)  
 This machine uses the above network configuration.
+
+## Server Roles
+![image](https://github.com/user-attachments/assets/f6bf6d74-6c6a-4015-921a-55efa7035555)  
+This server has file share services and IIS installed.
 
 
 # mgmt02-jan
@@ -94,6 +106,9 @@ This machine is used for the file share on the domain. Users files are stored on
 ![image](https://github.com/user-attachments/assets/b70b03b3-d2cc-404a-9da5-1ac57096b494)  
 [Add Description]
 
+## Server Roles
+![image](https://github.com/user-attachments/assets/1f706d5d-9718-4807-9b0f-5bcc47481aee)  
+This server has different file share services in use.
 
 # dfs02-jan
 ## Usage
@@ -102,6 +117,10 @@ This is a redundant machine for the other DFS machine. It does the same exact th
 ## Network Configuration
 ![image](https://github.com/user-attachments/assets/d27b5efa-6cd8-4573-a337-b8e30fb65f85)  
 [Add Description]
+
+## Server Roles
+![image](https://github.com/user-attachments/assets/a5c3c9ad-afe8-4a92-a774-904520260577)  
+This server has the same services as the last DFS server (dfs01-jan).
 
 
 # util01-jan
