@@ -1,0 +1,7 @@
+## Usage
+This machine is one of our workstations for users to do work on and for us to test Group Policies on.
+
+## Network Configuration
+![image](https://github.com/user-attachments/assets/70f70999-93cb-432f-80d8-eb1796f0c40c)  
+This workstation is configured completely by DHCP. The DHCP configuration can be seen below.  
+![image](https://github.com/user-attachments/assets/ff5f39e7-49bd-446c-b765-e6aa619d7c16)
