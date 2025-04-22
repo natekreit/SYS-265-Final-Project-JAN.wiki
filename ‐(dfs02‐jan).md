@@ -8,3 +8,7 @@ As you can see above the IP address for this machine is 172.16.1.103 and was con
 ## Server Roles
 ![image](https://github.com/user-attachments/assets/a5c3c9ad-afe8-4a92-a774-904520260577)  
 This server has the same services as the last DFS server (dfs01-jan).
+
+### In Use
+![image](https://github.com/user-attachments/assets/a8be2aa1-92a7-4d0d-9d73-e954f9c94197)  
+The screenshot above displayed the dfs02-jan file share. As you can see the dfs01 and dfs02 are redundant sharing the same files.
