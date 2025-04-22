@@ -17,3 +17,7 @@ The above screenshot displays the DNS service running and available to see and m
 ### Server Manager
 ![image](https://github.com/user-attachments/assets/2ac7edfe-ac74-4993-82eb-70c2afc01780)  
 The screenshot above displays that the server manager is on the management machine. From this view the different servers displayed and properly running different services.
+
+### Domain File Share
+![image](https://github.com/user-attachments/assets/195cada4-a0b4-4db1-867e-bdb684697018)  
+The domain file shares can be seen above. The main share that was used was the "\\jan.local\dfs" file share.
