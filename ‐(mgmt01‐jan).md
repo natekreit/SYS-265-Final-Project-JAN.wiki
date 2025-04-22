@@ -13,3 +13,7 @@ This server has file share services and IIS installed.
 ### DNS
 ![image](https://github.com/user-attachments/assets/7a2cb308-8485-4b9f-bedf-375f3f2537d6)  
 The above screenshot displays the DNS service running and available to see and modify from server manager.
+
+### Server Manager
+![image](https://github.com/user-attachments/assets/2ac7edfe-ac74-4993-82eb-70c2afc01780)  
+The screenshot above displays that the server manager is on the management machine. From this view the different servers displayed and properly running different services.
