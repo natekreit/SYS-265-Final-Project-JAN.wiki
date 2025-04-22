@@ -2,9 +2,14 @@
 This machine is our Active Directory controller for our servers.
 
 ## Network Configuration
-![image](https://github.com/user-attachments/assets/2af66227-b3d8-4f96-ac5f-8c17d764d139)  
-This machine uses the above network configuration.
+![image](https://github.com/user-attachments/assets/d16a54b1-9064-4f62-82ff-b53f8d94149a)  
+The IP address for this machine is 176.16.1.14. The hostname is mgmt01-jan and the machine is on the jan.local domain.
 
-## Server Roles
+## Services
+### Server Roles
 ![image](https://github.com/user-attachments/assets/f6bf6d74-6c6a-4015-921a-55efa7035555)  
 This server has file share services and IIS installed.
+
+### DNS
+![image](https://github.com/user-attachments/assets/7a2cb308-8485-4b9f-bedf-375f3f2537d6)  
+The above screenshot displays the DNS service running and available to see and modify from server manager.
