@@ -8,7 +8,8 @@
 
 # Tests
 ## Docker Service Deployed
-![{CD6C1A2F-ED11-49E4-B44B-F1605133C1F7}](https://github.com/user-attachments/assets/b8eae502-9197-4c5e-9d88-a4bae3c49fd7)
+![image](https://github.com/user-attachments/assets/95e2bdbd-ac61-4675-a2a7-7fc1761e536e)
+The screenshot above shows the successful running of Docker services by accessing the Nextcloud app that is running on Docker.
 
 ## Ansible Services
 ![image](https://github.com/user-attachments/assets/9075f4dc-d703-4eaa-88ec-14a9e04824a4) \
