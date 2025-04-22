@@ -3,7 +3,7 @@ This machine is used for the file share on the domain. Users files are stored on
 
 ## Network Configuration
 ![image](https://github.com/user-attachments/assets/b70b03b3-d2cc-404a-9da5-1ac57096b494)  
-As you can see above the IP address for this machine is 172.16.1.102 and was configured via DHCP.
+As you can see above the IP address for this machine is 172.16.1.102 and was configured via DHCP. The hostname for this machine is dfs01-jan and it is on the jan.local domain.
 
 ## Server Roles
 ![image](https://github.com/user-attachments/assets/1f706d5d-9718-4807-9b0f-5bcc47481aee)  
