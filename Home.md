@@ -23,7 +23,7 @@ Members of this project:
 | mgmt01-jan      | 172.16.1.14  | Server 2019 GUI   | Active Directory Controller | jan-loc              | [Link](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/%E2%80%90(mgmt01%E2%80%90jan)) |
 | mgmt02-jan      | 172.16.1.16  | Ubuntu            | Controls ansible hosts      | jan, deployer        | [Link](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/%E2%80%90(mgmt02%E2%80%90jan)) |
 | docker01-jan    | 172.16.1.5   | Ubuntu            | Hosting Docker              | jan-loc              | [Link](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/%E2%80%90(docker01%E2%80%90jan)) |
-| dfs01-jan       | 172.17.1.102 | Server 2019 Core  | File System                 | Administrator        | [Link](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/%E2%80%90(dfs01%E2%80%90jan)) |
+| dfs01-jan       | 172.16.1.102 | Server 2019 Core  | File System                 | Administrator        | [Link](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/%E2%80%90(dfs01%E2%80%90jan)) |
 | dfs02-jan       | 172.16.1.103 | Server 2019 Core  | File System                 | Administrator        | [Link](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/%E2%80%90(dfs02%E2%80%90jan)) |
 | util01-jan      | 172.16.1.15  | Rocky 8           | Testing                     | root,                | [Link](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/%E2%80%90(util01%E2%80%90jan)) |
 | dhcp01-jan      | 172.16.1.10  | Rocky 8           | Dynamic Host Config Proto   | root, deployer       | [Link](https://github.com/natekreit/SYS-265-Final-Project-JAN/wiki/%E2%80%90(dhcp01%E2%80%90jan)) |
